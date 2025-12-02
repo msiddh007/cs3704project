@@ -1,0 +1,9 @@
+Have Python installed
+1. Go into Backend directory
+2.open terminal inside folder in VSCode
+3.run the command: python -m venv .venv
+4.run command: .\.venv\Scripts\Activate.ps1 
+5.pip install -r requirements.txt
+6.go into back directory with: cd back
+7.Run command: py manage.py runserver 
+Run the command (deactivate) to get out of venv

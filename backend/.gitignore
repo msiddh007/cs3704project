@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables (DB creds, secret key, etc.)
+.env
+*.env
+.env.* 
+*.secret
+
+# Django
+db.sqlite3
+/static/
+media/
+*.log
+
+# Django migrations - (Optional: keep if you want schema tracking)
+# **BUT** since your models use managed=False and DB is external,
+# you probably won't track migrations right now:
+#migrations/
+
+# Local settings / overrides
+settings_local.py
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# System specific files
+.DS_Store
+Thumbs.db
+
+# Backup / archive files
+*.bak
+*.tmp
+*.swp
+*.orig
+*.zip
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# Coverage / pytest
+htmlcov/
+coverage.xml
+.pytest_cache/
+
+# MySQL / Postgres dumps + CSVs
+*.sql
+*.dump
+*.csv
+
+# Node leftovers (if accidentally installed in backend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Compiled static files (if using collectstatic output locally)
+staticfiles/

@@ -1,0 +1,52 @@
+/* Import Tailwind CSS base styles */
+@import "tailwindcss";
+
+/* Define Virginia Tech color variables */
+:root {
+  /* VT Brand Colors */
+  --vt-maroon: #861F41;
+  --vt-burntOrange: #E5751F;
+  --vt-hokieStone: #75787b;
+  --vt-white: #FFFFFF;
+
+  /* Theme colors using VT palette */
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary: var(--vt-maroon);
+  --secondary: var(--vt-burntOrange);
+  --accent: var(--vt-hokieStone);
+}
+
+/* Link custom variables to Tailwind theme values */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-vt-maroon: var(--vt-maroon);
+  --color-vt-orange: var(--vt-burntOrange);
+  --color-vt-stone: var(--vt-hokieStone);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Apply dark mode color scheme */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1a1a1a;
+    --foreground: #ededed;
+  }
+}
+
+/* Set base page styles */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Ensure full viewport coverage for VT backgrounds */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
